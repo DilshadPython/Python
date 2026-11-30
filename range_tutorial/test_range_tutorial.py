@@ -1,11 +1,19 @@
 import datetime
 import unittest
-from cloud_app.tutorials.range_basics import (
-    starter_range_examples,
-    range_and_number_formatting,
-    datetime_and_graphics_formatting,
-    range_vs_xrange_mechanics,
-)
+try:
+    from range_tutorial.range_basics import (
+        starter_range_examples,
+        range_and_number_formatting,
+        datetime_and_graphics_formatting,
+        range_vs_xrange_mechanics,
+    )
+except ImportError:
+    from range_basics import (
+        starter_range_examples,
+        range_and_number_formatting,
+        datetime_and_graphics_formatting,
+        range_vs_xrange_mechanics,
+    )
 
 
 class TestRangeTutorial(unittest.TestCase):

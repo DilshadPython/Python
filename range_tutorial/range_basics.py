@@ -220,3 +220,30 @@ def range_vs_xrange_mechanics(
             "lazy sequence object operating with fixed O(1) memory."
         ),
     }
+
+
+def generate_sequence(start: int = 0, stop: Optional[int] = None, step: int = 1) -> List[int]:
+    """Helper function generating sequence list for test backwards compatibility."""
+    if stop is None:
+        return list(range(start))
+    if step == 0:
+        raise ValueError("step must not be zero")
+    return list(range(start, stop, step))
+
+
+def format_grid(rows: int, cols: int) -> List[str]:
+    """Helper function generating formatted grid list for test backwards compatibility."""
+    if not isinstance(rows, int) or not isinstance(cols, int):
+        raise TypeError("rows and cols must be integers")
+    if rows <= 0 or cols <= 0:
+        raise ValueError("rows and cols must be positive integers")
+    grid: List[str] = []
+    for r in range(rows):
+        row_str = "  ".join(f"{r}x{c}y" for c in range(cols))
+        grid.append(row_str)
+    return grid
+
+
+def format_horizontal_sequence(start: int, stop: int, step: int = 1) -> str:
+    """Helper function generating space-separated horizontal string."""
+    return " ".join(str(x) for x in range(start, stop, step))

@@ -8,6 +8,13 @@ Highlights:
 4. `statistics` mathematical functions (PEP 450)
 """
 
+# =========================================================================
+# MODULE IMPORT EXPLANATION & PURPOSE:
+# - `from enum import Enum, auto`: Standard enumeration support module (PEP 435).
+# - `from functools import singledispatch`: Single-dispatch generic function decorator (PEP 443).
+# - `from pathlib import Path`: Object-oriented filesystem path manipulation (PEP 428).
+# - `import statistics`: Built-in mathematical statistics module (PEP 450).
+# =========================================================================
 from enum import Enum, auto
 from functools import singledispatch
 from pathlib import Path

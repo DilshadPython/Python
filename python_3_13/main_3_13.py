@@ -9,9 +9,29 @@ Highlights:
 5. Summary of GIL-free multi-threading and JIT Compiler
 """
 
+# =========================================================================
+# MODULE IMPORT EXPLANATION & PURPOSE:
+# - `import sys`: System configuration and runtime metadata inspection (`sys.version`).
+# - `import warnings`: Standard warning management module (`@warnings.deprecated`, PEP 702).
+# - `from typing import TypeIs, ReadOnly, TypedDict, TypeVar, Optional`: Type system updates:
+#   * TypeIs (PEP 742): Precise symmetric type narrowing functions.
+#   * ReadOnly: Immutable key annotations inside TypedDict schemas.
+#   * TypeVar: Generic variable creation with default parameter support (PEP 696).
+# =========================================================================
 import sys
 import warnings
-from typing import TypeIs, ReadOnly, TypedDict, TypeVar, Optional
+from typing import TypedDict, TypeVar, Optional
+
+# PEP 742 (TypeIs) and ReadOnly introduced in Python 3.13
+try:
+    from typing import TypeIs, ReadOnly  # type: ignore
+except ImportError:
+    try:
+        from typing_extensions import TypeIs, ReadOnly  # type: ignore
+    except ImportError:
+        # Fallback dummy type wrappers for pre-3.13 runtimes
+        TypeIs = Any = object  # type: ignore
+        ReadOnly = Any = object  # type: ignore
 
 
 # 1. Precise Type Narrowing (`typing.TypeIs`) (PEP 742)
@@ -39,7 +59,10 @@ def demo_type_is() -> None:
 
 # 2. Type Parameter Defaults (PEP 696)
 # Specify default type 'str' for generic parameter T via TypeVar(..., default=...)
-T = TypeVar("T", default=str)
+try:
+    T = TypeVar("T", default=str)  # type: ignore
+except TypeError:
+    T = TypeVar("T")  # Fallback for Python < 3.13
 
 
 class Container:
@@ -83,8 +106,17 @@ def demo_read_only_typeddict() -> None:
     print()
 
 
-# 4. Standard Deprecation Decorator (`warnings.deprecated`) (PEP 702)
-@warnings.deprecated("old_legacy_function is deprecated; use new_modern_function instead.")
+# PEP 702 warnings.deprecated decorator introduced in Python 3.13
+if hasattr(warnings, "deprecated"):
+    deprecated_decorator = warnings.deprecated
+else:
+    def deprecated_decorator(msg: str):
+        def decorator(func):
+            return func
+        return decorator
+
+
+@deprecated_decorator("old_legacy_function is deprecated; use new_modern_function instead.")
 def old_legacy_function() -> str:
     return "Legacy Output"
 

@@ -9,6 +9,12 @@ Highlights:
 5. `math.lcm` (Least Common Multiple)
 """
 
+# =========================================================================
+# MODULE IMPORT EXPLANATION & PURPOSE:
+# - `from datetime import datetime`: Standard datetime class for timestamp handling.
+# - `import math`: Mathematical utilities (`math.lcm` for Least Common Multiple).
+# - `from zoneinfo import ZoneInfo`: Native IANA time zone support (PEP 615).
+# =========================================================================
 from datetime import datetime
 import math
 from zoneinfo import ZoneInfo

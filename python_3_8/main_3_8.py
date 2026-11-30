@@ -9,6 +9,14 @@ Highlights:
 5. `math.prod` for iterable product calculations
 """
 
+# =========================================================================
+# MODULE IMPORT EXPLANATION & PURPOSE:
+# - `import math`: Standard mathematical functions (`math.prod` for multiplying iterables).
+# - `from typing import TypedDict, Literal, Protocol, List`: Advanced typing constructs:
+#   * TypedDict (PEP 589): Fixed key-value dictionary schemas.
+#   * Literal (PEP 586): Restrict values to explicit literals.
+#   * Protocol (PEP 544): Structural subtyping / duck-typing interface definitions.
+# =========================================================================
 import math
 from typing import TypedDict, Literal, Protocol, List
 

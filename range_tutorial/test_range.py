@@ -9,25 +9,46 @@ import datetime
 import unittest
 
 # Import functions from Range module scripts
-from range_basics import (
-    format_grid,
-    format_horizontal_sequence,
-    generate_sequence,
-)
-from range_formatting import format_range_numbers
-from number_formatting import format_float_precision, format_large_number
-from datetime_formatting import format_datetime_detailed, format_datetime_standard
-from graphics_3d import (
-    generate_ascii_pyramid,
-    generate_decreasing_space_pattern,
-    generate_single_sided_pyramid,
-)
-from range_vs_xrange import (
-    compare_range_memory_and_type,
-    demonstrate_range_attributes,
-    demonstrate_range_sequence_methods,
-    introspect_range_attributes_and_methods,
-)
+try:
+    from range_tutorial.range_basics import (
+        format_grid,
+        format_horizontal_sequence,
+        generate_sequence,
+    )
+    from range_tutorial.range_formatting import format_range_numbers
+    from range_tutorial.number_formatting import format_float_precision, format_large_number
+    from range_tutorial.datetime_formatting import format_datetime_detailed, format_datetime_standard
+    from range_tutorial.graphics_3d import (
+        generate_ascii_pyramid,
+        generate_decreasing_space_pattern,
+        generate_single_sided_pyramid,
+    )
+    from range_tutorial.range_vs_xrange import (
+        compare_range_memory_and_type,
+        demonstrate_range_attributes,
+        demonstrate_range_sequence_methods,
+        introspect_range_attributes_and_methods,
+    )
+except ImportError:
+    from range_basics import (
+        format_grid,
+        format_horizontal_sequence,
+        generate_sequence,
+    )
+    from range_formatting import format_range_numbers
+    from number_formatting import format_float_precision, format_large_number
+    from datetime_formatting import format_datetime_detailed, format_datetime_standard
+    from graphics_3d import (
+        generate_ascii_pyramid,
+        generate_decreasing_space_pattern,
+        generate_single_sided_pyramid,
+    )
+    from range_vs_xrange import (
+        compare_range_memory_and_type,
+        demonstrate_range_attributes,
+        demonstrate_range_sequence_methods,
+        introspect_range_attributes_and_methods,
+    )
 
 
 class TestRangeBasics(unittest.TestCase):

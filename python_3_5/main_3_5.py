@@ -9,6 +9,13 @@ Highlights:
 5. Directory scanning with `os.scandir` (PEP 471)
 """
 
+# =========================================================================
+# MODULE IMPORT EXPLANATION & PURPOSE:
+# - `import asyncio`: Asynchronous I/O, event loop, and coroutine execution framework (PEP 492).
+# - `import os`: Operating system interface utilities (`os.scandir` for directory scanning).
+# - `from pathlib import Path`: Object-oriented filesystem path manipulation (PEP 428).
+# - `from typing import List, Dict, Optional, Tuple`: Type hint annotations (PEP 484).
+# =========================================================================
 import asyncio
 import os
 from pathlib import Path

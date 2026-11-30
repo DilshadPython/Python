@@ -8,6 +8,11 @@ Highlights:
 4. Explicit Type Aliases (`TypeAlias`) (PEP 613)
 """
 
+# =========================================================================
+# MODULE IMPORT EXPLANATION & PURPOSE:
+# - `from dataclasses import dataclass`: Automatic class generator for pattern matching.
+# - `from typing import TypeAlias, Any`: Explicit type alias declaration (PEP 613) and fallback type.
+# =========================================================================
 from dataclasses import dataclass
 from typing import TypeAlias, Any
 

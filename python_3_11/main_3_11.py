@@ -9,6 +9,13 @@ Highlights:
 5. `enum.StrEnum` string enums
 """
 
+# =========================================================================
+# MODULE IMPORT EXPLANATION & PURPOSE:
+# - `import asyncio`: Asynchronous framework providing TaskGroup for structured concurrency.
+# - `from enum import StrEnum`: String enum class whose members are string instances.
+# - `import tomllib`: Standard library TOML configuration parser (PEP 680).
+# - `from typing import Self`: Method return type annotation matching enclosing class (PEP 673).
+# =========================================================================
 import asyncio
 from enum import StrEnum
 import tomllib

@@ -8,6 +8,14 @@ Highlights:
 4. Postponed annotations behavior (PEP 563)
 """
 
+# =========================================================================
+# MODULE IMPORT EXPLANATION & PURPOSE:
+# - `from __future__ import annotations`: Postponed annotation evaluation (PEP 563).
+# - `import contextvars`: Task-local and context-local variable storage (PEP 567).
+# - `from dataclasses import dataclass, field`: Data class creation and field utilities (PEP 557).
+# - `import time`: High-precision nanosecond timing functions (`perf_counter_ns`, PEP 564).
+# - `from typing import List, Optional`: Standard type hint generic containers (PEP 484).
+# =========================================================================
 from __future__ import annotations  # PEP 563: Postponed evaluation of annotations
 import contextvars
 from dataclasses import dataclass, field

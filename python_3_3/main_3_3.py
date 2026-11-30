@@ -8,6 +8,13 @@ Highlights:
 4. `shutil.which` for finding executable paths
 """
 
+# =========================================================================
+# MODULE IMPORT EXPLANATION & PURPOSE:
+# - `import ipaddress`: Native IPv4/IPv6 address and network parsing module (PEP 3144).
+# - `import shutil`: High-level file and executable operations (`shutil.which`).
+# - `from types import MappingProxyType`: Read-only view wrapper for dictionary mappings.
+# - `from typing import Generator, Iterable, Any`: PEP 484 type annotations for generators and iterables.
+# =========================================================================
 import ipaddress
 import shutil
 from types import MappingProxyType

@@ -9,6 +9,12 @@ Highlights:
 5. Class customization via `__init_subclass__` (PEP 487)
 """
 
+# =========================================================================
+# MODULE IMPORT EXPLANATION & PURPOSE:
+# - `import asyncio`: Asynchronous I/O framework for async generators & comprehensions (PEP 525/530).
+# - `import secrets`: Cryptographically strong random number generation module (PEP 506).
+# - `from typing import List, Dict`: Standard type annotation generics (PEP 484/526).
+# =========================================================================
 import asyncio
 import secrets
 from typing import List, Dict

@@ -7,6 +7,11 @@ Highlights:
 3. `@override` decorator (PEP 698)
 """
 
+# =========================================================================
+# MODULE IMPORT EXPLANATION & PURPOSE:
+# - `from typing import override, List, Dict`: @override decorator (PEP 698) to flag
+#   explicit method overrides, alongside legacy container type annotations.
+# =========================================================================
 from typing import override, List, Dict
 
 
