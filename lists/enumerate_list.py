@@ -3,7 +3,7 @@ Demonstrates positional indexing during iteration using built-in enumerate().
 """
 
 def demo_enumerate():
-    fruits = ['Apple', 'Banana', 'Cherry', 'Date']
+    fruits = ['Apple', 'Banana', 'Cherry', 'Date', 'Fig', 'Grape']
     
     indexed_list = []
     print('Iterating with enumerate():')

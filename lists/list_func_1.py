@@ -18,6 +18,9 @@ def demo_add_methods():
     languages.insert(3, 'Go')
     print('After insert(3, "Go"):', languages)
 
+    # final display of languages list
+    print('\nFinal languages:', languages)
+
     return languages
 
 if __name__ == '__main__':

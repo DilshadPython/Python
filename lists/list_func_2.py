@@ -13,11 +13,19 @@ def demo_list_operations():
     # Insert list as sub-element
     web_tech = ['Google', 'Microsoft', 'Apple']
     languages.insert(1, web_tech)
-    print('After inserting list at index 1:', languages)
+    print('\n After inserting list at index 1:', languages)
+
+    # append at the end of the list
+    languages.append('Hadoop')
+    print('\n After appending "Hadoop" at the end:', languages)
+
+    # mixing current and web_tech into languages list
+    languages.extend(web_tech)
+    print('\n After extending languages with web_tech:', languages)
 
     # Retrieve index position
     js_index = languages.index('JavaScript')
-    print('Index of "JavaScript":', js_index)
+    print('\nIndex of "JavaScript":', js_index)
 
     return lang_copy, js_index
 
