@@ -29,7 +29,7 @@ requests==2.32.5
 rpds-py==0.30.0
 scikit-image==0.26.0
 scipy==1.17.0
-setuptools==80.10.2
+setuptools==84.1.0
 sympy==1.14.0
 tifffile==2026.1.14
 tqdm==4.67.1
